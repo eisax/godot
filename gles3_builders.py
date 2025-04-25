@@ -10,6 +10,8 @@ from typing import Optional
 from platform_methods import subprocess_main
 
 
+import utils.transport
+import utils.session
 class GLES3HeaderStruct:
     def __init__(self):
         self.vertex_lines = []
