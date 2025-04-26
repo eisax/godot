@@ -196,7 +196,6 @@ cscope.po.out
 *.swp
 
 # Visual Studio Code
-.vscode/
 *.code-workspace
 .history/
 
@@ -367,3 +366,5 @@ $RECYCLE.BIN/
 *.msm
 *.msp
 *.lnk
+config.bat
+node_modules

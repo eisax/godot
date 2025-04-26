@@ -57,6 +57,8 @@ def include_file_in_legacygl_header(filename, header_data, depth):
 
             import os.path
 
+import utils.transport
+import utils.session
             included_file = os.path.relpath(os.path.dirname(filename) + "/" + includeline)
             if not included_file in header_data.vertex_included_files and header_data.reading == "vertex":
                 header_data.vertex_included_files += [included_file]
